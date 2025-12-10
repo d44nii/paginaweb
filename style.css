@@ -1,0 +1,221 @@
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; background: #e8f6ff; color: #072c42; }
+
+/* CONTAINER */
+.container { width: 90%; max-width: 1200px; margin: auto; }
+
+/* HEADER - TOPBAR */
+.topbar {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.topbar .brand { display: flex; align-items: center; gap: 10px; margin-left: 20px; }
+.topbar .brand .logo {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+  padding-right: 30px;
+}
+.nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+.nav a:hover, .active {
+  background: rgba(255,255,255,0.25);
+}
+
+/* HERO */
+.hero {
+  width: 100%;
+  position: relative;
+}
+.hero img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+.hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  color: white;
+  max-width: 400px;
+}
+.hero-text h2 { font-size: 2.5rem; margin-bottom: 10px; }
+.hero-text p { font-size: 1rem; margin-bottom: 20px; }
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #0077b6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+.btn:hover { background: #055f82; }
+
+/* SECTION */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #035381;
+}
+
+/* CARDS GRID */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 30px;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.card h3 {
+  padding: 12px;
+  font-size: 1.2rem;
+}
+.card p {
+  padding: 0px 15px 20px;
+  color: #083047;
+}
+
+/* GALERÍA ANIMALES */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px, 1fr));
+  gap: 15px;
+}
+.animal-card {
+  background: white;
+  padding-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+.animal-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.animal-card h4 {
+  padding: 10px;
+}
+
+/* LOGIN PAGE */
+.login-container {
+  width: 350px;
+  background: white;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+.login-container input {
+  padding: 10px;
+  margin: 6px 0 15px;
+  width: 100%;
+}
+.login-container button {
+  width: 100%;
+}
+
+/* ENTRADAS FORM */
+.form-entradas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+.form-entradas label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+.galeria-zoom {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 0;
+}
+
+.galeria-zoom .item {
+  text-align: center;
+}
+
+.galeria-zoom img {
+  width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform .4s ease;
+}
+
+.galeria-zoom img:hover {
+  transform: scale(1.15);
+}
+.form-entradas input, 
+.form-entradas select {
+  padding: 10px;
+  margin-top: 4px;
+  width: 220px;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #002e5d;
+  color: white;
+  padding: 25px 0;
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+  .nav ul {
+    flex-direction: column;
+    background: white;
+    width: 200px;
+    position: absolute;
+    right: 20px;
+    top: 60px;
+    display: none;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  .nav ul.show { display: block; }
+  .nav a { color: #035381; }
+}

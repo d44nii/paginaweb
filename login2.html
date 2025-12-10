@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Login / Crear una Cuenta</title>
+    <link rel="stylesheet" href="logincss.css">
+    <script src="loginjava.js"> </script>
+</head>
+<body>
+<ul class="regresar"><a href="index.html">Inicio</a></ul>
+<div class="container">
+    <div id="crearCuenta">
+        <h2>Crear Cuenta</h2>
+        <input type="text" id="newUser" placeholder="Usuario">
+        <input type="password" id="newPass" placeholder="Contraseña">
+        <button onclick="registrar()">Registrarse</button>
+        <div class="link" onclick="mostrarLogin()">Ya tengo cuenta</div>
+    </div>
+
+    <div id="login" class="hidden">
+        <h2>Iniciar Sesión</h2>
+        <input type="text" id="loginUser" placeholder="Usuario">
+        <input type="password" id="loginPass" placeholder="Contraseña">
+        <button onclick="iniciarSesion()">Entrar</button>
+        <div class="link" onclick="mostrarCrearCuenta()">Crear una cuenta</div>
+    </div>
+</div>
+</body>
+</html>
